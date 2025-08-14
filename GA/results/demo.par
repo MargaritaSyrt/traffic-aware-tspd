@@ -1,0 +1,4 @@
+PROBLEM_FILE = results/demo.tsp
+OUTPUT_TOUR_FILE = results/result.tour
+RUNS = 1
+TIME_LIMIT = 30

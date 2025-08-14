@@ -1,0 +1,7 @@
+folium==0.20.0
+matplotlib==3.10.5
+numpy==2.3.2
+pyproj==3.7.1
+requests==2.32.4
+torch==2.8.0
+urllib3==2.5.0
